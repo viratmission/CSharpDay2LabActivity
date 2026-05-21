@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72CE501E-F763-4F4C-BA31-62C5B1DCD49E}|Day2_Activity6_Console\\Day2_Activity6_Console.csproj|z:\\saranjan\\c#\\day 3 #\\day2\\day2_activity6_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72CE501E-F763-4F4C-BA31-62C5B1DCD49E}|Day2_Activity6_Console\\Day2_Activity6_Console.csproj|solutionrelative:day2_activity6_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E23A1C0-D59C-42B4-B083-75F4CEFDBB16}|Day2_Activity5_Console\\Day2_Activity5_Console.csproj|z:\\saranjan\\c#\\day 3 #\\day2\\day2_activity5_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E23A1C0-D59C-42B4-B083-75F4CEFDBB16}|Day2_Activity5_Console\\Day2_Activity5_Console.csproj|solutionrelative:day2_activity5_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB9EF39-7148-40A5-AD59-C82380D55D8C}|Day2_Activity3_Console\\Day2_Activity3_Console.csproj|z:\\saranjan\\c#\\day 3 #\\day2\\day2_activity3_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB9EF39-7148-40A5-AD59-C82380D55D8C}|Day2_Activity3_Console\\Day2_Activity3_Console.csproj|solutionrelative:day2_activity3_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F591D3-5F13-4F90-8459-95E7542BB5DA}|Day2_Activity2_Console\\Day2_Activity2_Console.csproj|z:\\saranjan\\c#\\day 3 #\\day2\\day2_activity2_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F591D3-5F13-4F90-8459-95E7542BB5DA}|Day2_Activity2_Console\\Day2_Activity2_Console.csproj|solutionrelative:day2_activity2_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB5876C-23B3-44C3-A556-3E854E043698}|Day2_Activity1_Console\\Day2_Activity1_Console.csproj|z:\\saranjan\\c#\\day 3 #\\day2\\day2_activity1_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB5876C-23B3-44C3-A556-3E854E043698}|Day2_Activity1_Console\\Day2_Activity1_Console.csproj|solutionrelative:day2_activity1_console\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity6_Console\\Day2.cs",
+              "RelativeDocumentMoniker": "Day2_Activity6_Console\\Day2.cs",
+              "ToolTip": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity6_Console\\Day2.cs",
+              "RelativeToolTip": "Day2_Activity6_Console\\Day2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:56:43.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity5_Console\\Day2.cs",
+              "RelativeDocumentMoniker": "Day2_Activity5_Console\\Day2.cs",
+              "ToolTip": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity5_Console\\Day2.cs",
+              "RelativeToolTip": "Day2_Activity5_Console\\Day2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:11:17.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity3_Console\\Day2.cs",
+              "RelativeDocumentMoniker": "Day2_Activity3_Console\\Day2.cs",
+              "ToolTip": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity3_Console\\Day2.cs",
+              "RelativeToolTip": "Day2_Activity3_Console\\Day2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:00:22.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity2_Console\\Day2.cs",
+              "RelativeDocumentMoniker": "Day2_Activity2_Console\\Day2.cs",
+              "ToolTip": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity2_Console\\Day2.cs",
+              "RelativeToolTip": "Day2_Activity2_Console\\Day2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T03:50:42.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity1_Console\\Day2.cs",
+              "RelativeDocumentMoniker": "Day2_Activity1_Console\\Day2.cs",
+              "ToolTip": "Z:\\saranjan\\C#\\Day 3 #\\Day2\\Day2_Activity1_Console\\Day2.cs",
+              "RelativeToolTip": "Day2_Activity1_Console\\Day2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T03:38:41.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
